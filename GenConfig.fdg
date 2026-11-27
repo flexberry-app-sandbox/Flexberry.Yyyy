@@ -11,7 +11,7 @@
   "GenerationItems": {
     "Validate": false,
     "AppScaffolding": {
-      "InitFromTemplate": true,
+      "InitFromTemplate": false,
       "TemplateDirectoryPath": ".\\tmp"
     },
     "Frontend": {
@@ -35,7 +35,7 @@
       "Java": true
     },
     "Docker": {
-      "Dockerfile": false,
+      "Dockerfile": true,
       "DockerfileAutobuild": false,
       "DockerBuildShellScript": false,
       "DockerSwarm": false
@@ -48,7 +48,7 @@
     "Storage": {
       "Mssql": {
         "DiffSql": false,
-        "FullSql": false,
+        "FullSql": true,
         "LiquibaseSql": false,
         "Security": false,
         "AdminUser": false,
